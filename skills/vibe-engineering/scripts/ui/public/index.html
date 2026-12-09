@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Vibe Engineering</title>
+  <meta name="description" content="A local dashboard for your 3D printer: live camera, current print, queue, filament and time-lapses.">
+  <meta name="theme-color" content="#0F1011" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F3F4F6" media="(prefers-color-scheme: light)">
+  <meta name="color-scheme" content="dark light">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Vibe">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="referrer" content="same-origin">
+  <link rel="icon" href="/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+  <link rel="manifest" href="/manifest.webmanifest" crossorigin="use-credentials">
+  <link rel="stylesheet" href="/app.css">
+  <link rel="modulepreload" href="/js/icons.js">
+  <script type="module" src="/js/app.js"></script>
+</head>
+<body>
+  <div id="app" class="app">
+    <main class="main">
+      <div class="view" id="view">
+        <div class="page"><div class="view-loading"><div class="skel skel-title"></div><div class="skel skel-block"></div></div></div>
+      </div>
+    </main>
+  </div>
+  <div id="sheets" class="sheets"></div>
+  <div id="toasts" class="toasts" aria-live="polite" aria-atomic="false"></div>
+  <noscript>
+    <div class="noscript">This dashboard needs JavaScript. Turn it on in your browser and reload the page.</div>
+  </noscript>
+</body>
+</html>

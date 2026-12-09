@@ -1,0 +1,5 @@
+Vibe Engineering source snapshot: d13e9b77f296
+Read README.md and skills/vibe-engineering/references/safety.md before setup.
+Extract the ZIP first. On a supported machine, use ./install.sh --dry-run to inspect the changes.
+Configure your own printer locally. This ZIP contains no configured printer, access codes, personal records or print history.
+The code is MIT-licensed. Printing and CAD can also be done manually; the dragon kits do not require the skill.
