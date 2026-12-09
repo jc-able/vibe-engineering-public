@@ -88,7 +88,7 @@ node ~/.vibe-engineering/bin/vibe.mjs test
 
 Restart your agents (quit Claude Desktop completely, start a new Claude Code session, restart Cursor, Antigravity, OpenCode or the Codex app). For Claude Desktop, also upload `~/.vibe-engineering/vibe-engineering-skill.zip` under Customize → Skills.
 
-Installing just the skill from GitHub also works with the [skills CLI](https://github.com/vercel-labs/skills) (`npx skills add jc-able/vibe-engineering -g`). The agent then runs the installer from the skill folder the first time it needs the printer.
+Installing just the skill from GitHub also works with the [skills CLI](https://github.com/vercel-labs/skills) (`npx skills add jc-able/vibe-engineering-public --skill vibe-engineering -g`). The agent then runs the installer from the skill folder the first time it needs the printer.
 
 ### Printer settings
 
